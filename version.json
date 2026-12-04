@@ -1,0 +1,8 @@
+{
+  "versionCode": 760,
+  "versionName": "7.6",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v7.6/iSPACETV-7.6.apk",
+  "sha256": "e46c4a04d4ea951a047e73704d44022207118101ff8c2bb864b9f1449da16a0d",
+  "mandatory": false,
+  "notes": "Fixed missing sound on some live channels."
+}
