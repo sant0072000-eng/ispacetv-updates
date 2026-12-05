@@ -1,8 +1,8 @@
 {
-  "versionCode": 780,
-  "versionName": "7.8",
-  "apkUrl": "https://raw.githubusercontent.com/sant0072000-eng/ispacetv-updates/main/iSPACETV-7.8.apk",
+  "versionCode": 760,
+  "versionName": "7.6",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v7.6/iSPACETV-7.6.apk",
   "sha256": "47b276fbdcc612deb8eb5e78180b7ac6f5b484bacfae016d863d82e2ed8601e0",
   "mandatory": false,
-  "notes": "Version 7.8: Added Picture-in-Picture mode, fast poster prefetching, hourly update notification pill, and native FFmpeg audio decoders."
+  "notes": "Fixed missing sound on some live channels."
 }
