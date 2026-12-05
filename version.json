@@ -1,8 +1,8 @@
 {
-  "versionCode": 800,
-  "versionName": "8.0",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.0/iSPACETV-8.0.apk",
-  "sha256": "6b1f63185bd08536fc9d17c1418e501f71e4a69035695bdb6c1b7cd371832efa",
+  "versionCode": 810,
+  "versionName": "8.1",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.1/iSPACETV-8.1.apk",
+  "sha256": "e5892a68e9980a68cb8d5072084c1c198fd1f36f1c1edda496e5895c77e84b7f",
   "mandatory": false,
-  "notes": "New refresh button, faster posters, sleep timer, picture-in-picture and a fresh look."
+  "notes": "Easier remote control selection in Continue Watching and other improvements."
 }
