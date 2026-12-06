@@ -1,8 +1,8 @@
 {
   "versionCode": 820,
   "versionName": "8.2",
-  "apkUrl": "https://raw.githubusercontent.com/sant0072000-eng/ispacetv-updates/main/iSPACETV-8.2.apk",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.2/iSPACETV-8.2.apk",
   "sha256": "60a4b5bf1ed249e00eb542ba8fda1565e3949796a0a5279359e75475639935fe",
   "mandatory": false,
-  "notes": "Version 8.2: Added Geo IPTV server support (http://geoiptv.one:8880), multi-server switcher, Picture-in-Picture mode, and FFmpeg audio decoders."
+  "notes": "New: choose between iSPACE TV Premium, Strong and Geo IPTV in Change Server, each with its own login."
 }
