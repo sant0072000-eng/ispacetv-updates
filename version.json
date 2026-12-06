@@ -1,8 +1,8 @@
 {
-  "versionCode": 820,
-  "versionName": "8.2",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.2/iSPACETV-8.2.apk",
-  "sha256": "60a4b5bf1ed249e00eb542ba8fda1565e3949796a0a5279359e75475639935fe",
+  "versionCode": 830,
+  "versionName": "8.3",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.3/iSPACETV-8.3.apk",
+  "sha256": "2b0fedf6d93f289c2137a1649d2bc47407ab95eb6b0f8fbbaa9742b914395d89",
   "mandatory": false,
-  "notes": "New: choose between iSPACE TV Premium, Strong and Geo IPTV in Change Server, each with its own login."
+  "notes": "Adult titles no longer appear in Continue Watching, and customers can now remove titles from it."
 }
