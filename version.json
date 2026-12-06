@@ -1,8 +1,8 @@
 {
-  "versionCode": 831,
-  "versionName": "8.3.1",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.3.1/iSPACETV-8.3.1.apk",
-  "sha256": "8397505922ae2bea00cea7bf0e469555a1f5a085defc2b81ccd5c526d0ebd356",
+  "versionCode": 840,
+  "versionName": "8.4",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.4/iSPACETV-8.4.apk",
+  "sha256": "28e2d0e2562cdb42829899d7786e0ac151d3da62dd2ef17c4a9f930013168e6d",
   "mandatory": false,
-  "notes": "New Clear Continue Watching button, and adult titles no longer appear in Continue Watching."
+  "notes": "Small improvements and support for counting installs."
 }
