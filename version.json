@@ -1,8 +1,7 @@
 {
-  "versionCode": 850,
-  "versionName": "8.5",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.5/iSPACETV-8.5.apk",
-  "sha256": "e007bb275a6eb6c57c63fdc7bb74cba43833ddd6fb843a571a88300a51307ae9",
-  "mandatory": false,
-  "notes": "New: search everything from the home screen, voice search, 15-second skip buttons on phones, and adult titles never appear in search."
+  "versionCode": 860,
+  "versionName": "8.6",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.6/iSPACETV-8.6.apk",
+  "sha256": "180dd0f6e5cb83c0e84356c1771405e3c72f8cbc3fed2bf558b1a097c2831d4a",
+  "notes": "New: search everything, voice search, 15-second skip buttons, Previous and Next movie, a better fit on phones and foldables, and automatic updates from now on."
 }
