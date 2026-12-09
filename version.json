@@ -1,7 +1,8 @@
 {
   "versionCode": 870,
   "versionName": "8.7",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.7/iSPACETV-8.7.apk",
-  "sha256": "7b80cf8f4fdb7f5becc4e3fa0fdf665ad88cc3eef3316e21fcfb3caccf041467",
-  "notes": "Continue Watching now resumes where you left off, with progress bars. Next-episode countdown, and a Report a problem button."
+  "apkUrl": "https://raw.githubusercontent.com/sant0072000-eng/ispacetv-updates/main/iSPACETV-8.7.apk",
+  "sha256": "5712290660f38b986437533e19f84ea29c4bd7525e4dfe6ff0de772aa011178b",
+  "mandatory": false,
+  "notes": "Version 8.7: Added adult content subtitle filter, custom problem reporting panel, series resume support, and FFmpeg audio decoders."
 }
