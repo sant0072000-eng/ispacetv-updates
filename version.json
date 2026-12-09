@@ -1,7 +1,8 @@
 {
-  "versionCode": 880,
-  "versionName": "8.8",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.8/iSPACETV-8.8.apk",
-  "sha256": "7a726761a4e7850bbc17b0f648036c5cd774e4de146de1a712058233995a8c6c",
-  "notes": "Continue Watching now resumes where you left off, with progress bars. Next-episode countdown, and a Report a problem button."
+  "versionCode": 900,
+  "versionName": "9.0",
+  "apkUrl": "https://raw.githubusercontent.com/sant0072000-eng/ispacetv-updates/main/iSPACETV-9.0.apk",
+  "sha256": "2f0f8d335f0ef3f5d5f3c45980c7c3dfa7cec70f4b44d81232abfdf6e7d9cf4c",
+  "mandatory": false,
+  "notes": "Version 9.0 Major Release: Automatic update installer, Picture-in-Picture mode, fast poster prefetching, and native FFmpeg audio decoders."
 }
