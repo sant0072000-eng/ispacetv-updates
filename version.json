@@ -1,7 +1,7 @@
 {
-  "versionCode": 860,
-  "versionName": "8.6",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.6/iSPACETV-8.6.apk",
-  "sha256": "180dd0f6e5cb83c0e84356c1771405e3c72f8cbc3fed2bf558b1a097c2831d4a",
-  "notes": "New: search everything, voice search, 15-second skip buttons, Previous and Next movie, a better fit on phones and foldables, and automatic updates from now on."
+  "versionCode": 870,
+  "versionName": "8.7",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v8.7/iSPACETV-8.7.apk",
+  "sha256": "7b80cf8f4fdb7f5becc4e3fa0fdf665ad88cc3eef3316e21fcfb3caccf041467",
+  "notes": "Continue Watching now resumes where you left off, with progress bars. Next-episode countdown, and a Report a problem button."
 }
