@@ -1,8 +1,7 @@
 {
-  "versionCode": 870,
-  "versionName": "8.7",
-  "apkUrl": "https://raw.githubusercontent.com/sant0072000-eng/ispacetv-updates/main/iSPACETV-8.7.apk",
-  "sha256": "5712290660f38b986437533e19f84ea29c4bd7525e4dfe6ff0de772aa011178b",
-  "mandatory": false,
-  "notes": "Version 8.7: Added adult content subtitle filter, custom problem reporting panel, series resume support, and FFmpeg audio decoders."
+  "versionCode": 880,
+  "versionName": "8.8",
+  "apkUrl": "https://raw.githubusercontent.com/sant0072000-eng/ispacetv-updates/main/iSPACETV-8.8.apk",
+  "sha256": "7a726761a4e7850bbc17b0f648036c5cd774e4de146de1a712058233995a8c6c",
+  "notes": "Version 8.8: Security manifest updates, Picture-in-Picture mode, fast poster prefetching, and FFmpeg audio decoders."
 }
