@@ -1,8 +1,8 @@
 {
-  "versionCode": 900,
-  "versionName": "9.0",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.0/iSPACETV-9.0.apk",
-  "sha256": "9afa42e204d4302d6857a96f40f5b45c489e062fedfc447f4d5ee87ac8f9c667",
-  "mandatory": true,
-  "notes": "Version 9.0 Major Release: Automatic update installer, Picture-in-Picture mode, fast poster prefetching, and native FFmpeg audio decoders."
+  "versionCode": 920,
+  "versionName": "9.2",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.2/iSPACETV-9.2.apk",
+  "sha256": "63b813c823563c11a23c1e4d4799671ab7c5c0efdcfaebf30e207e632b6a7ea5",
+  "mandatory": false,
+  "notes": "Fixes new movies that did not play, and updates are now optional."
 }
