@@ -1,8 +1,8 @@
 {
-  "versionCode": 920,
-  "versionName": "9.2",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.2/iSPACETV-9.2.apk",
-  "sha256": "63b813c823563c11a23c1e4d4799671ab7c5c0efdcfaebf30e207e632b6a7ea5",
+  "versionCode": 950,
+  "versionName": "9.5",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.5/iSPACETV-9.5.apk",
+  "sha256": "a8c2e1888a2b44d04e7f2b3bb335da263ff0f31febc2ef7ffdf521b77aec7592",
   "mandatory": false,
-  "notes": "Fixes new movies that did not play, and updates are now optional."
+  "notes": "New Sports Channels section: live and finished matches sorted by cricket, football, golf and more, now loading much faster."
 }
