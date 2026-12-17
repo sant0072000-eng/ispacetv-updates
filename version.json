@@ -2,7 +2,7 @@
   "versionCode": 960,
   "versionName": "9.6",
   "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.6/iSPACETV-9.6.apk",
-  "sha256": "4b0ffb5ed533b2a85ffc96bb061b13cc9b9e56d539d6c4b53d9c2661f26b9baa",
+  "sha256": "14ebabc0353f269d282b5bd34ac3c5b2552380c1c76f43404298a1194a57dda8",
   "mandatory": false,
   "notes": "Fixes the Google Play Protect 'harmful app blocked' warning some customers saw when updating."
 }
