@@ -1,8 +1,8 @@
 {
-  "versionCode": 960,
-  "versionName": "9.6",
+  "versionCode": 970,
+  "versionName": "9.7",
   "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.6/iSPACETV-9.6.apk",
-  "sha256": "14ebabc0353f269d282b5bd34ac3c5b2552380c1c76f43404298a1194a57dda8",
+  "sha256": "695048f1f346e25a8722e53202c414dc6b6729904672d3d04b253cacb36e6101",
   "mandatory": false,
-  "notes": "Fixes the Google Play Protect 'harmful app blocked' warning some customers saw when updating."
+  "notes": "Auto-resume & smart episode auto-scroll for TV series."
 }
