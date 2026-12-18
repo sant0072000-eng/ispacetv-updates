@@ -1,7 +1,7 @@
 {
   "versionCode": 970,
   "versionName": "9.7",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.6/iSPACETV-9.6.apk",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v9.7/iSPACETV-9.7.apk",
   "sha256": "695048f1f346e25a8722e53202c414dc6b6729904672d3d04b253cacb36e6101",
   "mandatory": false,
   "notes": "Auto-resume & smart episode auto-scroll for TV series."
