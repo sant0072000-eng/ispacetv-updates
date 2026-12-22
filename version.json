@@ -1,10 +1,10 @@
 {
-  "versionCode": 10000,
-  "versionName": "10.0",
+  "versionCode": 10100,
+  "versionName": "10.1",
   "minVersionCode": 0,
   "mandatory": false,
-  "notes": "Version 10.0 is ready on GitHub! Tap the glowing UPDATE NOW button at the bottom right of your screen to download directly.",
-  "releaseNotes": "Version 10.0 release with 32-bit & 64-bit native decoders, Android 5.1+ compatibility, Netflix-style Who's watching profile selection, and Modern Theme (Starshare Style).",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v10.0/iSPACETV-10.0.apk",
-  "sha256": "429e8f481c7f6ea5c7d52e280c4544fcd4dcdcc1c7fa7391b7d607f851008cad"
+  "notes": "A new version (v10.1) is available on GitHub. Tap UPDATE NOW to update.",
+  "releaseNotes": "Version 10.1 release with 4K video surface audio menu resync fixes, 6-column poster grids, vibrant golden focus rings, and Modern Theme (Starshare Style).",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v10.1/iSPACETV-10.1.apk",
+  "sha256": "1ef5b55614bdf1b10f29042a0ef2b522e85c5cb39f2143100407f66eac000a15"
 }
