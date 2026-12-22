@@ -1,10 +1,10 @@
 {
-  "versionCode": 10200,
-  "versionName": "10.2",
+  "versionCode": 10300,
+  "versionName": "10.3",
   "minVersionCode": 0,
   "mandatory": false,
-  "notes": "A new version (v10.2) is available on GitHub. Tap UPDATE NOW to update.",
-  "releaseNotes": "Version 10.2 with Smooth Playback: less buffering on Fire Stick and weak Wi-Fi, automatic quality adjustment, Modern Theme, profiles and kids profile, HDR Enhance.",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v10.2/iSPACETV-10.2.apk",
-  "sha256": "881396f44854da101cb74e119344b4206639387aba86565d248cb83944e7b028"
+  "notes": "A new version (v10.3) is available on GitHub. Tap UPDATE NOW to update.",
+  "releaseNotes": "Version 10.3 with Smooth Playback less buffering, Modern Theme, profiles and kids profile, HDR Enhance.",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v10.3/iSPACETV-10.3.apk",
+  "sha256": "3e3bf5783033e478466b0308736d3f5f5b5fa609895e17cef73678b7a7de739b"
 }
