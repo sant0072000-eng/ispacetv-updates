@@ -1,10 +1,10 @@
 {
-  "versionCode": 10300,
-  "versionName": "10.3",
+  "versionCode": 10500,
+  "versionName": "10.5",
   "minVersionCode": 0,
   "mandatory": false,
-  "notes": "A new version (v10.3) is available on GitHub. Tap UPDATE NOW to update.",
-  "releaseNotes": "Version 10.3 with Smooth Playback less buffering, Modern Theme, profiles and kids profile, HDR Enhance.",
-  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v10.3/iSPACETV-10.3.apk",
-  "sha256": "3e3bf5783033e478466b0308736d3f5f5b5fa609895e17cef73678b7a7de739b"
+  "notes": "A new version (v10.5) is available. Tap UPDATE NOW to update.",
+  "releaseNotes": "Who's Watching profile screen with big crisp profile pictures, Add Profile and Manage Profiles. Shows only if a named profile is added; otherwise opens straight to home. Smooth Playback anti-buffering, Modern theme, profiles + kids profile, HDR Enhance.",
+  "apkUrl": "https://github.com/sant0072000-eng/ispacetv-updates/releases/download/v10.5/iSPACETV-10.5.apk",
+  "sha256": "50dcf70bf8c12bb347c30ed4eaa2d04216f39ef2c81b264f280694fa700740fe"
 }
